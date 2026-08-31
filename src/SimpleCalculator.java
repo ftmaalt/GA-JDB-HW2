@@ -65,7 +65,7 @@ public class SimpleCalculator {
     }
 
 
-
+// Main Method
     public static void main(String[] args) {
         SimpleCalculator calculator= new SimpleCalculator();
         System.out.println("\n ---"+calculator.calculator_name+"--- \n");
